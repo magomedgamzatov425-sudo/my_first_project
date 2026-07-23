@@ -1,0 +1,17 @@
+a = float(input("Введите первое число: "))
+b = float(input("Введите второе число: "))
+op = input("Что сделать? (+, -, *, /): ")
+
+if op == "+":
+    print(a + b)
+elif op == "-":
+    print(a - b)
+elif op == "*":
+    print(a * b)
+elif op == "/":
+    if b == 0:
+        print("На ноль делить нельзя!")
+    else:
+        print(a / b)
+else:
+    print("Неверная операция!")
